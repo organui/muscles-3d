@@ -1,11 +1,12 @@
 import { mkdir } from 'node:fs/promises'
 import { createHash } from 'node:crypto'
 import { readFileSync } from 'node:fs'
-import { Document, NodeIO } from '@gltf-transform/core'
+import { Document } from '@gltf-transform/core'
 import { MeshoptSimplifier } from 'meshoptimizer'
 import { BufferGeometry, Float32BufferAttribute, Color } from 'three'
 import inputs from './model-inputs.json'
 import { structures } from '../src/anatomy'
+import { compress, modelIO } from './compress-model'
 
 // Simplification bound in source millimetres. Each mesh keeps its shape to
 // within this distance; very small meshes keep at least FLOOR triangles.
@@ -206,7 +207,7 @@ for (const { structure, positions, indices } of prepared) {
   )
   geometry.dispose()
 }
-const runtime = await new NodeIO().writeBinary(doc)
+const runtime = await (await modelIO()).writeBinary(await compress(doc))
 await Bun.write('public/models/muscles.glb', runtime)
 const manifest = {
   dataset: 'BodyParts3D',
