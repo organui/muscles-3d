@@ -42,8 +42,8 @@
   },
   "runtime": {
     "file": "muscles.glb",
-    "bytes": 5624592,
-    "sha256": "615ed2cf0d5ca9aa63f30bb806a65c740ed2ab057463a19505e19eff2bf207ce"
+    "bytes": 1674264,
+    "sha256": "410113b471ade028085dfaa6e557b7bf537046c1d3496c624bd96dcfba5ec88e"
   },
   "structures": [
     {

@@ -2,7 +2,7 @@
 
 A minimal, standalone, open-source explorer of the skeletal muscles of the whole body, built with React, TypeScript, Three.js, React Three Fiber, Vite, and Bun. It follows the [OrganUI Heart](https://github.com/organui/heart-3d) explorer's selection, framing, panel and toolbar behaviour.
 
-**Status:** working local demo. 177 selectable muscles and tendons in 15 body regions, a real bundled model (5.6 MB), responsive layouts, and checked desktop/mobile interactions. Public deployment and clinical anatomy review have not been completed.
+**Status:** working local demo. 177 selectable muscles and tendons in 15 body regions, a real bundled model (1.7 MB, meshopt-compressed), responsive layouts, and checked desktop/mobile interactions. Public deployment and clinical anatomy review have not been completed.
 
 ![OrganUI Muscles desktop explorer](docs/screenshots/desktop.png)
 
